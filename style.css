@@ -1,0 +1,1915 @@
+/* =======================
+   RESET
+======================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+
+/* =======================
+   BODY
+======================= */
+
+body{
+
+  height:100vh;
+
+  overflow:hidden;
+
+  color:white;
+
+  font-family:'Press Start 2P', cursive;
+
+  background:
+  radial-gradient(circle at top,#1a1a40,#0a0a1f);
+
+}
+
+
+
+/* =======================
+   STARS
+======================= */
+
+.stars{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+z-index:0;
+
+}
+
+
+.stars::after{
+
+content:"";
+
+position:absolute;
+
+width:2px;
+
+height:2px;
+
+background:white;
+
+
+box-shadow:
+
+50px 100px white,
+200px 300px white,
+400px 150px white,
+600px 250px white,
+800px 120px white,
+1000px 400px white;
+
+
+animation:blink 2s infinite alternate;
+
+}
+
+
+
+@keyframes blink{
+
+from{
+opacity:.3;
+}
+
+to{
+opacity:1;
+}
+
+}
+
+
+
+
+
+/* =======================
+   BACKGROUND CITY
+======================= */
+
+
+.background{
+
+position:fixed;
+
+width:100%;
+
+height:100%;
+
+z-index:1;
+
+overflow:hidden;
+
+}
+
+
+
+.city{
+
+position:absolute;
+
+width:200%;
+
+height:100%;
+
+background:url("city.png") repeat-x;
+
+background-size:contain;
+
+animation:cityMove 20s linear infinite;
+
+}
+
+
+
+@keyframes cityMove{
+
+
+from{
+transform:translateX(0);
+}
+
+
+to{
+transform:translateX(-50%);
+}
+
+
+}
+
+
+
+
+
+
+/* =======================
+   CHARACTER
+======================= */
+
+
+.character{
+
+position:absolute;
+
+bottom:20px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:160px;
+
+height:160px;
+
+
+background:url("character.png") no-repeat center;
+
+background-size:contain;
+
+z-index:10;
+
+
+transition:.5s;
+
+}
+
+
+
+.character.pos-left{
+left:25%;
+}
+
+
+.character.pos-center{
+left:50%;
+}
+
+
+.character.pos-right{
+left:75%;
+}
+
+
+
+
+
+
+/* =======================
+   SLIDE
+======================= */
+
+
+#slides{
+
+position:relative;
+
+width:100%;
+
+height:100vh;
+
+z-index:2;
+
+}
+
+
+
+.slide{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+
+display:none;
+
+
+justify-content:center;
+
+align-items:center;
+
+
+}
+
+
+
+.slide.active{
+
+display:flex;
+
+}
+
+
+
+
+
+
+
+/* =======================
+   CARD
+======================= */
+
+
+.card{
+
+
+background:
+rgba(20,20,60,.75);
+
+
+padding:30px;
+
+
+border-radius:15px;
+
+
+border:2px solid #ff7bd5;
+
+
+box-shadow:
+
+0 0 10px #ff7bd5,
+
+0 0 20px #7bafff;
+
+
+text-align:center;
+
+
+max-width:90%;
+
+
+}
+
+
+
+
+h1,h2{
+
+margin-bottom:20px;
+
+line-height:1.5;
+
+}
+
+
+
+p{
+
+font-size:12px;
+
+line-height:1.8;
+
+}
+
+
+
+
+
+/* =======================
+BUTTON
+======================= */
+
+
+button{
+
+
+margin-top:20px;
+
+
+padding:12px 20px;
+
+
+border:none;
+
+
+border-radius:10px;
+
+
+background:
+linear-gradient(45deg,#ff7bd5,#7bafff);
+
+
+color:white;
+
+
+cursor:pointer;
+
+
+font-family:inherit;
+
+
+transition:.3s;
+
+
+}
+
+
+
+button:hover{
+
+transform:scale(1.1);
+
+box-shadow:0 0 15px #ff7bd5;
+
+}
+
+
+
+button:active{
+
+transform:scale(.9);
+
+}
+
+
+
+
+
+
+
+/* =======================
+NAV
+======================= */
+
+
+.nav{
+
+
+position:fixed;
+
+
+bottom:20px;
+
+
+width:50px;
+
+
+height:50px;
+
+
+border-radius:50%;
+
+
+z-index:20;
+
+
+background:
+rgba(255,255,255,.1);
+
+
+}
+
+
+
+.prev{
+
+left:20px;
+
+}
+
+
+
+.next{
+
+right:20px;
+
+}
+
+
+
+
+
+
+/* =======================
+ MUSIC
+======================= */
+
+
+.music-btn{
+
+
+position:fixed;
+
+
+top:20px;
+
+
+right:20px;
+
+
+z-index:30;
+
+
+background:rgba(0,0,0,.5);
+
+
+}
+
+
+
+
+
+
+
+/* =======================
+ QUIZ
+======================= */
+
+
+.quiz button{
+
+display:block;
+
+width:80%;
+
+margin:10px auto;
+
+}
+
+
+
+.correct{
+
+background:#00c853!important;
+
+}
+
+
+
+.wrong{
+
+background:#d50000!important;
+
+}
+
+
+
+
+
+
+
+/* =======================
+ LETTER
+======================= */
+
+
+#letterBox{
+
+
+margin-top:20px;
+
+
+padding:15px;
+
+
+background:rgba(255,255,255,.1);
+
+
+border-radius:10px;
+
+
+border:1px solid white;
+
+
+cursor:pointer;
+
+
+}
+
+
+
+
+
+
+/* =======================
+ MINI GAME
+======================= */
+
+
+#game{
+
+
+position:fixed;
+
+
+top:0;
+
+left:0;
+
+
+width:100%;
+
+
+height:100%;
+
+
+display:flex;
+
+
+justify-content:center;
+
+
+align-items:center;
+
+
+background:rgba(0,0,0,.9);
+
+
+z-index:999;
+
+
+
+}
+
+
+
+
+/* INI KUNCI AGAR GAME HILANG */
+
+#game.hidden{
+
+
+display:none!important;
+
+
+}
+
+
+
+.hidden{
+
+
+display:none!important;
+
+
+}
+
+
+
+
+
+.game-card{
+
+
+background:#0a0a1f;
+
+
+}
+
+
+
+#gameArea{
+
+
+width:300px;
+
+
+height:300px;
+
+
+position:relative;
+
+
+margin:15px auto;
+
+
+background:rgba(0,0,0,.5);
+
+
+border:2px solid #7bafff;
+
+
+border-radius:15px;
+
+
+overflow:hidden;
+
+
+}
+
+
+
+
+.target{
+
+
+position:absolute;
+
+
+width:40px;
+
+
+height:40px;
+
+
+font-size:24px;
+
+
+cursor:pointer;
+
+
+}
+
+
+
+
+
+
+
+
+/* =======================
+ CHARACTER ANIMATION
+======================= */
+
+
+.character.idle{
+
+animation:idle 1s infinite alternate;
+
+}
+
+
+@keyframes idle{
+
+from{
+
+transform:translate(-50%,0);
+
+}
+
+
+to{
+
+transform:translate(-50%,-8px);
+
+}
+
+
+}
+
+
+
+.character.walk{
+
+animation:walk .4s infinite alternate;
+
+}
+
+
+@keyframes walk{
+
+from{
+
+transform:translate(-50%,0);
+
+}
+
+
+to{
+
+transform:translate(-50%,-6px);
+
+}
+
+
+}
+
+
+
+.character.dance{
+
+animation:dance .5s infinite;
+
+}
+
+
+
+@keyframes dance{
+
+
+0%{
+
+transform:translate(-50%,0) rotate(0);
+
+}
+
+
+50%{
+
+transform:translate(-50%,0) rotate(10deg);
+
+}
+
+
+100%{
+
+transform:translate(-50%,0) rotate(-10deg);
+
+}
+
+
+}
+
+/* FOTO */
+.photo{
+    display:block;
+    margin:20px auto;
+
+    width:180px;
+    height:180px;
+
+    object-fit:cover;
+
+    border-radius:15px;
+
+    border:3px solid #fff;
+
+    box-shadow:
+        0 0 15px #7bafff,
+        0 0 30px #ff7bd5;
+}
+
+.character{
+    transition:
+        left 1.2s ease,
+        transform .3s;
+}
+
+/* =========================
+   PIXEL TRANSITION
+========================= */
+
+#transition{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:#000;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    z-index:99999;
+
+    transition:opacity .45s;
+
+}
+
+/* aktif */
+
+#transition.active{
+
+    opacity:1;
+
+}
+
+/* glitch */
+
+#transition::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background-image:
+
+        repeating-linear-gradient(
+            0deg,
+            transparent 0px,
+            transparent 4px,
+            rgba(255,255,255,.08) 5px
+        );
+
+    opacity:.35;
+
+    animation:pixelNoise .25s infinite;
+
+}
+
+@keyframes pixelNoise{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(6px);
+
+    }
+
+}
+
+/* ==========================
+   PIXEL MOSAIC TRANSITION
+========================== */
+
+#pixelTransition{
+
+    position:fixed;
+
+    inset:0;
+
+    display:grid;
+
+    grid-template-columns:repeat(20,1fr);
+
+    grid-template-rows:repeat(12,1fr);
+
+    pointer-events:none;
+
+    z-index:99999;
+
+}
+
+.pixel{
+
+    background:#000;
+
+    opacity:0;
+
+    transform:scale(0);
+
+}
+
+.pixel.show{
+
+    animation:pixelIn .35s forwards;
+
+}
+
+.pixel.hide{
+
+    animation:pixelOut .35s forwards;
+
+}
+
+@keyframes pixelIn{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(0);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+@keyframes pixelOut{
+
+    from{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+    to{
+
+        opacity:0;
+
+        transform:scale(0);
+
+    }
+
+}
+
+#birthdayOverlay{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+
+display:none;
+
+justify-content:center;
+align-items:center;
+flex-direction:column;
+
+background:rgba(0,0,0,.9);
+
+z-index:9999;
+
+text-align:center;
+
+}
+
+#birthdayOverlay h1{
+
+font-size:45px;
+color:#fff;
+
+animation:pop .7s;
+
+}
+
+#birthdayOverlay .cake{
+
+font-size:120px;
+
+margin:20px;
+
+animation:bounce 1s infinite;
+
+}
+
+#birthdayOverlay button{
+
+margin-top:30px;
+
+}
+
+.birthday-scene{
+
+position:fixed;
+left:0;
+top:0;
+
+width:100%;
+height:100%;
+
+background:#08111d;
+
+display:flex;
+flex-direction:column;
+
+justify-content:center;
+align-items:center;
+
+z-index:99999;
+
+overflow:hidden;
+
+}
+
+.hidden{
+
+display:none;
+
+}
+
+#birthdayText{
+
+opacity:0;
+
+font-size:55px;
+
+color:white;
+
+margin-top:40px;
+
+text-shadow:
+
+0 0 20px #fff,
+
+0 0 40px hotpink;
+
+transition:1s;
+
+}
+
+#continueBtn{
+
+opacity:0;
+
+margin-top:40px;
+
+transition:1s;
+
+}
+
+.cake{
+
+position:relative;
+
+width:220px;
+height:200px;
+
+transform:translateY(500px);
+
+transition:2s;
+
+}
+
+.cake.show{
+
+transform:translateY(0);
+
+}
+
+.cake-body{
+
+position:absolute;
+
+bottom:0;
+
+width:220px;
+
+height:120px;
+
+background:#ff9bd2;
+
+border:8px solid white;
+
+box-shadow:
+
+0 0 30px hotpink;
+
+}
+
+.candle{
+
+position:absolute;
+
+width:10px;
+
+height:0;
+
+background:white;
+
+bottom:120px;
+
+transition:.5s;
+
+}
+
+.c1{
+
+left:45px;
+
+}
+
+.c2{
+
+left:105px;
+
+}
+
+.c3{
+
+left:165px;
+
+}
+
+.candle.show{
+
+height:45px;
+
+}
+
+.flash-scene{
+
+position:fixed;
+left:0;
+top:0;
+
+width:100%;
+height:100%;
+
+background:#000;
+
+display:flex;
+flex-direction:column;
+
+justify-content:center;
+align-items:center;
+
+z-index:9999;
+
+overflow:hidden;
+
+}
+
+.hidden{
+
+display:none;
+
+}
+.camera-flash{
+    position:absolute;
+    inset:0;
+    background:white;
+    opacity:0;
+    pointer-events:none;   /* Tambahkan ini */
+}
+.polaroid{
+    position:relative;
+
+    background:white;
+    padding:15px;
+    border-radius:8px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.4);
+
+    transform:translateY(-600px) rotate(-12deg);
+
+    transition:1s;
+
+    z-index:10001;
+}
+.polaroid.show{
+
+transform:
+
+translateY(0)
+rotate(3deg);
+
+}
+
+.polaroid img{
+
+width:260px;
+
+display:block;
+
+border-radius:5px;
+
+}
+
+.polaroid p{
+    margin-top:10px;
+    font-size:20px;
+    text-align:center;
+    font-family:monospace;
+
+    color:#222;          /* <-- tambahkan */
+    font-weight:bold;    /* opsional */
+}
+
+#flashNext{
+    margin-top:40px;
+    opacity:0;
+    transition:.8s;
+
+    position:relative;
+    z-index:10002;
+}
+
+.photo-info{
+    position:absolute;
+
+    top:25px;
+    right:-180px;
+
+    width:160px;
+
+    color:white;
+
+    font-family:'Press Start 2P', cursive;
+    font-size:10px;
+
+    line-height:2.2;
+
+    text-align:left;
+
+    opacity:.75;
+
+    text-shadow:
+        0 0 10px #7bafff,
+        0 0 20px hotpink;
+}
+
+#continueBtn{
+    position:relative;
+    z-index:100001;
+}
+
+#gameCharacter{
+    position:absolute;
+
+    width:70px;
+    height:70px;
+
+    left:115px;
+    bottom:10px;
+
+    transition:left .45s ease,
+               top .45s ease;
+
+    z-index:20;
+}
+
+#gameCharacter img{
+    width:100%;
+}
+
+#gameArea .character{
+    width:70px;
+    height:70px;
+    transition:all .4s ease;
+    z-index:100;
+}
+
+#gameArea{
+    position:relative;
+    width:350px;
+    height:420px;
+    overflow:hidden;
+    background:#10152d;
+    border:3px solid #fff;
+}
+
+#player{
+    position:absolute;
+    bottom:10px;
+    left:150px;
+    font-size:42px;
+    transition:.08s linear;
+}
+
+.love{
+    position:absolute;
+    font-size:30px;
+}
+#gameArea{
+
+width:340px;
+height:420px;
+
+position:relative;
+
+overflow:hidden;
+
+border-radius:25px;
+
+background:
+
+linear-gradient(
+180deg,
+#ffcce5,
+#ffeef7
+);
+
+box-shadow:
+
+0 0 30px rgba(255,100,160,.5);
+
+}
+
+
+
+/* karakter */
+
+#player{
+
+position:absolute;
+
+bottom:15px;
+
+font-size:55px;
+
+transition:.1s;
+
+filter:
+
+drop-shadow(0 5px 5px #999);
+
+}
+
+
+
+/* hati */
+
+.love{
+
+position:absolute;
+
+font-size:40px;
+
+animation:
+
+spin 1s infinite linear;
+
+}
+
+
+
+@keyframes spin{
+
+0%{
+transform:rotate(0deg);
+}
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+
+
+/* close */
+
+#closeGame{
+
+position:absolute;
+
+right:15px;
+
+top:15px;
+
+z-index:10;
+
+border:none;
+
+background:#ff5c8a;
+
+color:white;
+
+font-size:20px;
+
+width:40px;
+
+height:40px;
+
+border-radius:50%;
+
+cursor:pointer;
+
+}
+
+#player{
+    position:absolute;
+    bottom:10px;
+    font-size:45px;
+}
+
+
+.love{
+    position:absolute;
+    font-size:35px;
+}
+
+#schoolScene{
+
+position:fixed;
+
+inset:0;
+
+overflow:hidden;
+
+background:
+
+linear-gradient(
+#6ec6ff,
+#dff6ff
+);
+
+
+z-index:9999;
+
+display:flex;
+
+align-items:flex-end;
+
+justify-content:center;
+
+
+animation:sceneFade 1.5s;
+
+}
+
+
+
+.hidden{
+
+display:none!important;
+
+}
+
+
+
+/* matahari */
+
+.sun{
+
+position:absolute;
+
+top:60px;
+
+right:100px;
+
+
+width:130px;
+
+height:130px;
+
+background:#fff3a3;
+
+border-radius:50%;
+
+
+box-shadow:
+
+0 0 80px 40px rgba(255,230,120,.7);
+
+
+animation:sunPulse 3s infinite;
+
+}
+
+
+
+
+/* cahaya */
+
+.light-ray{
+
+position:absolute;
+
+top:-200px;
+
+left:50%;
+
+width:300px;
+
+height:600px;
+
+
+background:
+
+linear-gradient(
+rgba(255,255,255,.5),
+transparent
+);
+
+
+transform:
+
+translateX(-50%)
+
+rotate(20deg);
+
+
+animation:lightMove 5s infinite;
+
+}
+
+
+
+
+
+/* awan */
+
+.cloud{
+
+position:absolute;
+
+width:150px;
+
+height:50px;
+
+background:white;
+
+border-radius:50px;
+
+opacity:.8;
+
+}
+
+
+
+.cloud1{
+
+top:120px;
+
+left:-200px;
+
+animation:cloudMove 18s infinite;
+
+}
+
+
+
+.cloud2{
+
+top:220px;
+
+right:-200px;
+
+animation:cloudMove2 25s infinite;
+
+}
+
+
+
+
+
+/* gedung */
+
+/* ======================
+SCHOOL CINEMATIC
+====================== */
+
+.school{
+
+position:absolute;
+
+bottom:120px;
+
+left:50%;
+
+transform:translateX(-50%) scale(.5);
+
+animation:schoolAppear 2s forwards;
+
+z-index:5;
+
+}
+
+
+
+.school-body{
+
+width:300px;
+
+height:220px;
+
+background:#fffaf0;
+
+border:8px solid #d99b55;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:20px;
+
+box-shadow:
+
+0 20px 40px rgba(0,0,0,.25);
+
+}
+
+
+
+.roof{
+
+position:absolute;
+
+top:-80px;
+
+left:-40px;
+
+border-left:190px solid transparent;
+
+border-right:190px solid transparent;
+
+border-bottom:90px solid #d94b4b;
+
+}
+
+
+
+.window{
+
+width:45px;
+
+height:55px;
+
+background:#75d9ff;
+
+border:4px solid #555;
+
+}
+
+
+
+.door{
+
+position:absolute;
+
+bottom:0;
+
+width:55px;
+
+height:100px;
+
+background:#8b4513;
+
+}
+
+
+
+.ground{
+
+position:absolute;
+
+bottom:0;
+
+height:120px;
+
+width:100%;
+
+background:
+
+linear-gradient(
+#75d84b,
+#3c9b35
+);
+
+z-index:2;
+
+}
+
+
+
+.character-school{
+
+position:absolute;
+
+bottom:100px;
+
+left:-100px;
+
+font-size:80px;
+
+z-index:10;
+
+animation:walkSchool 5s forwards;
+
+}
+
+
+
+@keyframes schoolAppear{
+
+0%{
+
+opacity:0;
+
+transform:
+
+translateX(-50%)
+
+scale(.3);
+
+}
+
+
+100%{
+
+opacity:1;
+
+transform:
+
+translateX(-50%)
+
+scale(1);
+
+}
+
+}
+
+
+/* karakter */
+
+.character-school{
+
+position:absolute;
+
+bottom:100px;
+
+left:-100px;
+
+
+font-size:80px;
+
+
+animation:
+
+walkSchool 5s forwards;
+
+}
+
+
+
+
+
+.memory-text{
+
+position:absolute;
+
+top:80px;
+
+text-align:center;
+
+color:white;
+
+text-shadow:
+
+0 5px 15px #555;
+
+
+animation:textAppear 3s;
+
+}
+
+
+
+.memory-text h1{
+
+font-size:35px;
+
+}
+
+
+
+
+/* Animasi */
+
+
+@keyframes schoolAppear{
+
+from{
+
+transform:scale(.5);
+
+opacity:0;
+
+}
+
+
+to{
+
+transform:scale(1);
+
+opacity:1;
+
+}
+
+}
+
+
+
+@keyframes walkSchool{
+
+to{
+
+left:55%;
+
+}
+
+}
+
+
+
+@keyframes cloudMove{
+
+to{
+
+left:110%;
+
+}
+
+}
+
+
+@keyframes cloudMove2{
+
+to{
+
+right:110%;
+
+}
+
+}
+
+
+
+@keyframes sunPulse{
+
+50%{
+
+transform:scale(1.1);
+
+}
+
+}
+
+
+
+@keyframes lightMove{
+
+50%{
+
+opacity:.3;
+
+}
+
+}
+
+
+
+@keyframes textAppear{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+
+
+@keyframes sceneFade{
+
+from{
+
+opacity:0;
+
+}
+
+
+to{
+
+opacity:1;
+
+}
+
+}

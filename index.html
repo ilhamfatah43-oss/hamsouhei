@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Special For My Bro 🎉</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+</head>
+
+<div id="transition"></div>
+<div id="pixelTransition"></div>
+</div>
+<body>
+
+  <div id="birthdayOverlay" class="hidden">
+
+    <h1>🎉 HAPPY BIRTHDAY GUS! 🎉</h1>
+
+    <div class="cake">🎂</div>
+
+    <p>
+        Semoga semua impianmu tercapai,
+        sehat selalu, dan tetap jadi Agus yang kita kenal 🤍
+    </p>
+
+    <button onclick="closeBirthday()">
+        Lanjut ➜
+    </button>
+
+</div>
+
+
+<div class="stars"></div>
+
+
+<div class="background">
+
+  <div class="city"></div>
+
+  <div id="character" class="character"></div>
+
+</div>
+
+
+
+
+<!-- MUSIC -->
+
+<button class="music-btn" onclick="toggleMusic()">
+🎵
+</button>
+
+
+<audio id="bgMusic" src="music.mp3" loop></audio>
+
+
+
+<!-- VOICE -->
+
+<audio id="voice" src="voice.mp3"></audio>
+
+
+
+
+
+<!-- SLIDES -->
+
+<div id="slides">
+
+
+
+<!-- SLIDE 1 -->
+
+<section class="slide active">
+
+<div class="card">
+
+<h1>HEY BRO! 👋</h1>
+
+<p>
+Ada sesuatu spesial buat AGUS 😎
+</p>
+
+
+<button onclick="nextSlide()">
+KLIK DI SINI ✨
+</button>
+
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- SLIDE 2 -->
+
+<section class="slide">
+
+<div class="card">
+
+<h2>Selamat Datang 🎉</h2>
+
+
+<p>
+HBD GUSSS,i wish u all the best
+</p>
+
+
+<button onclick="startBirthdayCutscene()">
+Klik Disini
+</button>
+
+<div id="birthdayScene" class="birthday-scene hidden">
+
+    <div class="stars"></div>
+
+    <div id="cake" class="cake">
+
+        <div class="candle c1"></div>
+        <div class="candle c2"></div>
+        <div class="candle c3"></div>
+
+        <div class="cake-body"></div>
+
+    </div>
+
+    <h1 id="birthdayText">
+        🎉 HAPPY BIRTHDAY AGUS 🎉
+    </h1>
+
+    <button id="continueBtn"
+        onclick="closeBirthdayCutscene()">
+        Lanjut →
+    </button>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+
+
+
+<!-- SLIDE 3 -->
+
+<section class="slide">
+
+<div class="card">
+
+
+<h2>Memory 1 📸</h2>
+
+
+<img src="foto.jpg" class="photo">
+
+
+<p>
+moment naik ungaran agus with ham so hee 💙
+</p>
+
+
+<button onclick="startFlashScene()">
+Klik Disini
+</button>
+</div>
+
+<div id="flashScene" class="flash-scene hidden">
+
+    <div class="camera-flash"></div>
+
+    <div id="polaroid" class="polaroid">
+
+        <img src="foto2.jpg">
+
+        <div class="photo-info">
+    <span>AULA SMANEGA</span><br>
+    <span>AT XI CLASS</span>
+</div>
+
+        <p>
+            📸 Salah satu momen terbaik 😎
+        </p>
+
+    </div>
+
+    <button id="flashNext"
+        onclick="closeFlashScene()">
+
+        Lanjut →
+
+    </button>
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+<!-- SLIDE 4 -->
+
+<section class="slide">
+
+
+<div class="card">
+
+
+<h2>Memory 2 📸</h2>
+
+
+<img src="foto2.jpg" class="photo">
+
+
+<p>
+photo random di aula with agus 😆
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+<!-- SLIDE 5 -->
+
+<section class="slide">
+
+<div class="card">
+
+<h2>Quiz 🧠</h2>
+
+<p>📍 Dimana pertama kali kita kenal?</p>
+
+<div class="quiz">
+
+    <button onclick="checkAnswer(this,false)">
+        📱 Instagram
+    </button>
+
+    <button onclick="checkAnswer(this,true)">
+        🏫 Di Sekolah
+    </button>
+
+    <button onclick="checkAnswer(this,false)">
+        🎮 Di Game
+    </button>
+
+</div>
+
+<p id="quizResult"></p>
+
+</div>
+
+</section>
+
+
+
+
+
+<!-- SLIDE 6 -->
+
+<section class="slide">
+
+
+<div class="card">
+
+
+<h2>
+SPESIAL 4u GUZZZ 💌
+</h2>
+
+
+
+<button onclick="openLetter()">
+
+Buka Surat
+
+</button>
+
+
+
+<div id="letterBox" class="hidden" ondblclick="openGame()">
+
+
+
+<p>
+guzz, makasih udah jadi temen yang sangatbaik 🙌
+
+<br><br>
+
+Mau sejauh apa pun lu pergi, jangan lupa pulang ya guz. Soalnya kapan pun lu balik ke Ambarawa, kita semua selalu nerima lu. 🤍🏡
+
+<br><br>
+
+<small>
+Klik 2x surat ini 👀
+</small>
+</p>
+
+</div>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+<!-- SLIDE 7 -->
+
+<section class="slide">
+
+
+<div class="card">
+
+
+<h2>
+Pesan Suara 🎤
+</h2>
+
+
+<button onclick="playVoice()">
+Play Voice
+</button>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+<!-- SLIDE 8 ENDING -->
+
+<section class="slide">
+
+
+<div class="card">
+
+
+<h1>
+THE END 🎉
+</h1>
+
+
+<p>
+SELAMAT ULANG TAHUN GUZZZZZZ 😎🔥
+</p>
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- MINI GAME -->
+
+
+<div id="game" class="hidden">
+
+    <div>
+        Score:
+        <span id="score">0</span>
+    </div>
+
+
+    <div id="gameArea"></div>
+
+
+    <div id="finishGame"></div>
+
+</div>
+
+
+
+<!-- NAV -->
+
+<button class="nav prev" onclick="prevSlide()">
+❮
+</button>
+
+
+<button class="nav next" onclick="nextSlide()">
+❯
+</button>
+
+
+
+
+
+
+<!-- CONFETTI LIBRARY -->
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+
+<!-- JS -->
+
+<script src="script.js"></script>
+
+<div id="schoolScene" class="hidden">
+
+    <div class="sun"></div>
+
+    <div class="cloud cloud1"></div>
+    <div class="cloud cloud2"></div>
+
+
+    <div class="school">
+
+        <div class="roof"></div>
+
+        <div class="school-body">
+
+            <div class="window"></div>
+            <div class="window"></div>
+            <div class="window"></div>
+
+            <div class="door"></div>
+
+        </div>
+
+    </div>
+
+
+    <div class="ground"></div>
+
+
+    <div class="character-school">
+        🧑
+    </div>
+
+
+    <div class="memory-text">
+
+        <h1>
+        Awal dari sebuah cerita...
+        </h1>
+
+        <p>
+        Tempat pertama kita saling mengenal 
+        </p>
+
+    </div>
+
+</div>
+</body>
+</html>
